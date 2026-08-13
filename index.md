@@ -50,7 +50,7 @@ list of potential topics [here](/assets/documents/aeneas.html).
 
 - **2026-07-12**: new [Microsoft blog post](https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/)
   about my work! You can learn more about how we made verification applicable to
-  real-world code, and generative AI helps us scale the proofs.
+  real-world code, and how generative AI helps us scale the proofs.
 - **2026-01-27**: I received an accessit at the [Gilles Kahn PhD thesis
   award](https://www.socinfo.fr/palmares-du-prix-de-these-gilles-kahn-2025/) from the
   French Academy of Science!
