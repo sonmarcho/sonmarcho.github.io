@@ -2,6 +2,19 @@
 layout: default
 ---
 
+<a name="ho2026symcrypt"></a>
+```
+@misc{ho2026symcrypt,
+      title={Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean},
+      author={Son Ho and Cédric Fournet and Jonathan Protzenko and Michael Naehrig and Joshua Clune and Patrick Longa and Guillaume Boisseau and Fernando Leal Sánchez and Aymeric Fromherz and Antoine Delignat-Lavaud},
+      year={2026},
+      eprint={2609.15648},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2609.15648},
+}
+```
+
 <a name="ho2025charon"></a>
 ```
 @InProceedings{ho2025charon,

@@ -5,6 +5,14 @@ title: "Papers & PCs"
 
 ## Publications
 
+### 2026
+* <a name="ho2026symcrypt"></a>
+  [**Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean**](https://arxiv.org/abs/2609.15648v1),
+  <ins>Son Ho</ins>, Cédric Fournet, Jonathan Protzenko, Michael Naehrig, Joshua Clune,
+  Patrick Longa, Guillaume Boisseau, Fernando Leal Sánchez, Aymeric Fromherz, and Antoine
+  Delignat-Lavaud, *(Preprint)*.
+  \[ [bib](papers_bib.html#ho2024charon) \].
+
 ### 2025
 * <a name="ho2025charon"></a>
   [**Charon: An Analysis Framework for Rust**](https://arxiv.org/abs/2410.18042),
