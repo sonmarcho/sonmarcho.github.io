@@ -14,13 +14,14 @@ title: ""
 
 # Introduction
 
-I am a post-doctoral researcher in the [Azure Research
-team](https://www.microsoft.com/en-us/research/group/azure-research/)
-in Cambdrige, UK.
+I am a researcher at Google in Paris, France.
 Previously, I did my PhD at [INRIA](https://www.inria.fr/fr/centre-inria-de-paris) in
 the [Prosecco](https://prosecco.gforge.inria.fr/) team, under the supervision of
 [Karthikeyan Bhargavan](https://prosecco.gforge.inria.fr/personal/karthik/) and [Jonathan
-Protzenko](https://jonathan.protzenko.fr/). My research field is the formal verification
+Protzenko](https://jonathan.protzenko.fr/), and my post-doc at
+in the [Azure Research team](https://www.microsoft.com/en-us/research/group/azure-research/)
+in Cambdrige, UK.
+My research field is the formal verification
 of computer programs, which basically consists in applying mathematical analyses to
 programs in order to check that they behave in some well-defined manner, for example that
 an embedded system never crashes, or that a cryptographic protocol never reveals secret
@@ -48,6 +49,7 @@ list of potential topics [here](/assets/documents/aeneas.html).
 
 # News
 
+- **2026-12-14**: I'm starting my new position at Google!
 - **2026-07-12**: new [Microsoft blog post](https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/)
   about my work! You can learn more about how we made verification applicable to
   real-world code, and how generative AI helps us scale the proofs.
