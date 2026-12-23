@@ -6,6 +6,11 @@ title: "Papers & PCs"
 ## Publications
 
 ### 2026
+* <a name="ho2026borrow"></a>
+  [**Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking**](https://arxiv.org/abs/2612.35978),
+  <ins>Son Ho</ins>, Guillaume Boisseau, and Aymeric Fromherz, *(Preprint)*.
+  \[ [bib](papers_bib.html#ho2026borrow) \].
+
 * <a name="ho2026symcrypt"></a>
   [**Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean**](https://arxiv.org/abs/2609.15648v1),
   <ins>Son Ho</ins>, Cédric Fournet, Jonathan Protzenko, Michael Naehrig, Joshua Clune,

@@ -2,6 +2,19 @@
 layout: default
 ---
 
+<a name="ho2026borrow"></a>
+```
+@misc{ho2026borrow,
+      title={Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking},
+      author={Son Ho and Guillaume Boisseau and Aymeric Fromherz},
+      year={2026},
+      eprint={2612.35978},
+      archivePrefix={arXiv},
+      primaryClass={cs.PL},
+      url={https://arxiv.org/abs/2612.35978},
+}
+```
+
 <a name="ho2026symcrypt"></a>
 ```
 @misc{ho2026symcrypt,
